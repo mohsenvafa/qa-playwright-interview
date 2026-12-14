@@ -1,0 +1,7 @@
+{
+  "name": "QA interview",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postCreateCommand": "npm ci && npx playwright install --with-deps chromium",
+  "forwardPorts": [4200],
+  "customizations": {"vscode":{"extensions":["ms-vsliveshare.vsliveshare"]}}
+}
